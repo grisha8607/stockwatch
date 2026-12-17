@@ -1,5 +1,9 @@
 # STOCKWATCH — Inventory Control
 
+[Open the live demo](https://grisha8607.github.io/stockwatch/)
+
+![Stock reconciliation and quantity history](preview.jpg)
+
 Compare storefront and supplier quantities, identify missing SKUs and mismatches, and review low or stale stock. Select a product to see source timestamps, reorder levels and historical observations.
 
 ## Run locally
